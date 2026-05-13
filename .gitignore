@@ -1,0 +1,28 @@
+# Datasets / data archives (download separately)
+data/
+*.rar
+*.zip
+
+# Trained models
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
